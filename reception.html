@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#0f291e" />
+  <title>Wedding Reception Invitation | 28 Dec 2026</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      --emerald-deep: #0f291e;
+      --emerald-rich: #1b4332;
+      --burgundy: #800f2f;
+      --rose-crimson: #a4133c;
+      --champagne: #f3d5b5;
+      --gold: #d4af37;
+      --gold-bright: #ffd166;
+      --ivory: #fcf9f2;
+      --pearl: #ffffff;
+      --text-dark: #1f1a1c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--ivory);
+      background-image: 
+        radial-gradient(circle at 0% 0%, rgba(212, 175, 55, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 100% 50%, rgba(128, 15, 47, 0.1) 0%, transparent 45%);
+      color: var(--text-dark);
+      line-height: 1.55;
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+
+    /* Full-Screen Repeating Celebration Canvas */
+    #celebrationCanvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* Luxury Gold Chandelier & Velvet Top Ribbon */
+    .luxury-topbar {
+      background: linear-gradient(90deg, var(--emerald-deep), var(--burgundy), var(--emerald-deep));
+      color: var(--gold-bright);
+      text-align: center;
+      padding: 0.45rem 1rem;
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      font-weight: 600;
+      border-bottom: 2px solid var(--gold);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      box-shadow: 0 4px 15px rgba(15, 41, 30, 0.35);
+    }
+
+    /* Hero Section: Royal Emerald & Burgundy Archway View */
+    .reception-hero {
+      background: 
+        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.28) 0%, transparent 60%),
+        linear-gradient(165deg, #0b1f17 0%, #1b4332 48%, #590d22 100%);
+      padding: 2rem 1rem 3rem;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 5px double var(--gold);
+    }
+
+    /* Subtle Geometric Jali Pattern Overlay */
+    .reception-hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(var(--gold) 0.75px, transparent 0.75px);
+      background-size: 26px 26px;
+      opacity: 0.12;
+      pointer-events: none;
+    }
+
+    /* Mughal Dome Arch Container */
+    .royal-arch-card {
+      max-width: 520px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, rgba(252, 249, 242, 0.98) 0%, rgba(248, 241, 229, 0.98) 100%);
+      border-radius: 220px 220px 28px 28px;
+      border: 3px solid var(--gold);
+      box-shadow: 
+        0 0 0 6px rgba(212, 175, 55, 0.2),
+        0 25px 60px rgba(0, 0, 0, 0.55);
+      padding: 2.4rem 1.25rem 1.8rem;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .bismillah-script {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--burgundy);
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+
+    .reception-pill {
+      display: inline-block;
+      background: var(--emerald-deep);
+      color: var(--gold-bright);
+      padding: 0.3rem 1.1rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      border: 1px solid var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    /* NEW PHOTO VIEW: Main Oval Medallion + 2 Overlapping Floating Polaroids */
+    .photo-stage {
+      position: relative;
+      height: 245px;
+      max-width: 340px;
+      margin: 0 auto 1.2rem;
+    }
+
+    .main-medallion {
+      width: 175px;
+      height: 220px;
+      margin: 0 auto;
+      border-radius: 50%;
+      padding: 6px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--burgundy), var(--gold));
+      box-shadow: 0 14px 30px rgba(15, 41, 30, 0.3);
+      position: relative;
+      z-index: 2;
+      cursor: pointer;
+    }
+
+    .main-medallion img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--pearl);
+    }
+
+    .floating-polaroid {
+      position: absolute;
+      bottom: 4px;
+      width: 102px;
+      height: 118px;
+      background: var(--pearl);
+      padding: 5px 5px 18px 5px;
+      border-radius: 10px;
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.22);
+      border: 1.5px solid var(--gold);
+      z-index: 3;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .floating-polaroid.left {
+      left: 2px;
+      transform: rotate(-10deg);
+    }
+
+    .floating-polaroid.right {
+      right: 2px;
+      transform: rotate(10deg);
+    }
+
+    .floating-polaroid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .zoom-hint {
+      font-size: 0.72rem;
+      color: var(--emerald-rich);
+      font-weight: 600;
+      margin-bottom: 0.6rem;
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.2);
+      padding: 3px 12px;
+      border-radius: 20px;
+    }
+
+    .reception-title {
+      font-family: 'Cinzel Decorative', serif;
+      font-size: 2rem;
+      color: var(--emerald-deep);
+      line-height: 1.2;
+      margin-bottom: 0.5rem;
+    }
+
+    .reception-title span {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      color: var(--burgundy);
+      font-style: italic;
+      font-weight: 600;
+      margin-top: 0.15rem;
+    }
+
+    .invite-prose {
+      font-size: 0.9rem;
+      color: #4a3f35;
+      max-width: 420px;
+      margin: 0 auto 1.15rem;
+    }
+
+    /* Velvet Date Ribbon */
+    .date-banner {
+      background: linear-gradient(90deg, var(--burgundy), var(--rose-crimson), var(--burgundy));
+      color: var(--pearl);
+      padding: 0.65rem 1rem;
+      border-radius: 12px;
+      border: 1.5px solid var(--gold);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 700;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 16px rgba(128, 15, 47, 0.28);
+    }
+
+    /* Circular Gold-Ring Countdown Bar (Outside Card on Emerald Velvet) */
+    .countdown-strip {
+      max-width: 460px;
+      margin: 1.6rem auto 0;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .countdown-label {
+      color: var(--champagne);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 0.75rem;
+    }
+
+    .ring-countdown {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .ring-item {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: rgba(15, 41, 30, 0.85);
+      border: 2.5px solid var(--gold);
+      box-shadow: inset 0 0 12px rgba(212, 175, 55, 0.35), 0 6px 14px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: var(--pearl);
+    }
+
+    .ring-item span {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      line-height: 1;
+    }
+
+    .ring-item small {
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--champagne);
+      margin-top: 2px;
+    }
+
+    /* Details Section: Horizontal Split-Ticket Cards */
+    .suite-section {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 2.4rem 1rem 1.5rem;
+    }
+
+    .suite-heading {
+      text-align: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 2.2rem;
+      color: var(--emerald-deep);
+      margin-bottom: 0.2rem;
+    }
+
+    .suite-subheading {
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--burgundy);
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 1.6rem;
+    }
+
+    .ticket-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .ticket-card {
+      display: flex;
+      background: var(--pearl);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid #e6dec8;
+      box-shadow: 0 10px 25px rgba(15, 41, 30, 0.08);
+    }
+
+    .ticket-stub {
+      width: 88px;
+      background: linear-gradient(180deg, var(--emerald-deep), var(--emerald-rich));
+      color: var(--gold-bright);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem 0.5rem;
+      border-right: 2px dashed var(--gold);
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .ticket-card:nth-child(2) .ticket-stub {
+      background: linear-gradient(180deg, var(--burgundy), var(--rose-crimson));
+    }
+
+    .ticket-stub-icon {
+      font-size: 1.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .ticket-stub-label {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 700;
+      color: var(--champagne);
+    }
+
+    .ticket-body {
+      padding: 1.2rem 1.15rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .ticket-body h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.45rem;
+      color: var(--emerald-deep);
+      margin-bottom: 0.25rem;
+    }
+
+    .ticket-highlight {
+      font-weight: 700;
+      color: var(--burgundy);
+      font-size: 0.95rem;
+    }
+
+    .ticket-note {
+      font-size: 0.84rem;
+      color: #554b42;
+      margin-top: 0.25rem;
+    }
+
+    .ticket-action {
+      display: inline-block;
+      align-self: flex-start;
+      margin-top: 0.75rem;
+      padding: 0.55rem 1.15rem;
+      background: var(--emerald-deep);
+      color: var(--gold-bright);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .ticket-card:nth-child(2) .ticket-action {
+      background: var(--burgundy);
+    }
+
+    /* Attire Pills inside 3rd Ticket */
+    .attire-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.45rem;
+      margin-top: 0.4rem;
+    }
+
+    .attire-pill {
+      background: var(--ivory);
+      border-left: 3px solid var(--gold);
+      padding: 0.45rem 0.7rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+    }
+
+    /* Full-Screen Lightbox */
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(10, 22, 16, 0.94);
+      z-index: 3000;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    .lightbox.active {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 82vh;
+      border-radius: 14px;
+      border: 3px solid var(--gold);
+      object-fit: contain;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--burgundy);
+      color: #fff;
+      border: 2px solid var(--gold);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    /* Sticky Luxury Bottom Bar */
+    .reception-bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(15, 41, 30, 0.97);
+      border-top: 2px solid var(--gold);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      padding: 0.55rem 0.75rem;
+      z-index: 1000;
+      box-shadow: 0 -6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.3rem;
+      padding: 0.6rem 0.35rem;
+      border-radius: 10px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--gold);
+      cursor: pointer;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--champagne);
+    }
+
+    .nav-btn.gold {
+      background: linear-gradient(90deg, var(--gold), var(--gold-bright));
+      color: var(--emerald-deep);
+      border: none;
+      font-weight: 700;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.2rem 1rem;
+      background: var(--emerald-deep);
+      color: var(--champagne);
+      font-size: 0.85rem;
+      border-top: 3px solid var(--gold);
+      margin-top: 1.5rem;
+    }
+
+    @media (min-width: 720px) {
+      .royal-arch-card { padding: 3rem 2.4rem 2.2rem; }
+      .photo-stage { height: 270px; max-width: 390px; }
+      .main-medallion { width: 200px; height: 245px; }
+      .floating-polaroid { width: 120px; height: 138px; }
+      .reception-bottom-bar { max-width: 520px; margin: 0 auto; border-radius: 16px 16px 0 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Non-Stop Golden Sparkles & Rose Petal Celebration Canvas -->
+  <canvas id="celebrationCanvas"></canvas>
+
+  <!-- Top Luxury Ribbon -->
+  <div class="luxury-topbar">
+    ✦ Wedding Reception Invitation • 28 Dec 2026 ✦
+  </div>
+
+  <!-- Hero Section with Mughal Arch & Medallion + Polaroid Photo View -->
+  <header class="reception-hero">
+    <div class="royal-arch-card">
+      <p class="bismillah-script">Bismillahir Rahmanir Rahim</p>
+      <span class="reception-pill">👑 Grand Wedding Reception 👑</span>
+
+      <!-- NEW PHOTO VIEW: Central Oval Medallion + 2 Floating Polaroid Frames -->
+      <div class="photo-stage">
+        <div class="floating-polaroid left" onclick="openLightbox(this.querySelector('img').src)">
+          <img 
+            src="reception-1.jpg" 
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80';" 
+            alt="Reception Moment 1" 
+          />
+        </div>
+
+        <div class="main-medallion" onclick="openLightbox(this.querySelector('img').src)">
+          <img 
+            src="reception-2.jpg" 
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1610173827002-62c0f1f05d04?auto=format&fit=crop&w=700&q=80';" 
+            alt="Main Couple Reception Portrait" 
+          />
+        </div>
+
+        <div class="floating-polaroid right" onclick="openLightbox(this.querySelector('img').src)">
+          <img 
+            src="reception-3.jpg" 
+            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1545232972-907660f47c16?auto=format&fit=crop&w=600&q=80';" 
+            alt="Reception Moment 2" 
+          />
+        </div>
+      </div>
+
+      <span class="zoom-hint">✨ Tap any portrait to view full screen</span>
+
+      <h1 class="reception-title">
+        Wedding Reception
+        <span>A Celebration of Love &amp; New Beginnings</span>
+      </h1>
+
+      <p class="invite-prose">
+        Together with our parents and families, we request the honor of your presence and prayers at our Wedding Reception luncheon.
+      </p>
+
+      <div class="date-banner">
+        <span>🗓️ Monday, 28 December 2026</span>
+        <span>•</span>
+        <span>🕐 1:00 PM</span>
+      </div>
+    </div>
+
+    <!-- Circular Gold-Ring Countdown Strip -->
+    <div class="countdown-strip">
+      <p class="countdown-label">Counting Down to the Reception</p>
+      <div class="ring-countdown" id="countdown">
+        <div class="ring-item"><span id="days">00</span><small>Days</small></div>
+        <div class="ring-item"><span id="hours">00</span><small>Hours</small></div>
+        <div class="ring-item"><span id="minutes">00</span><small>Mins</small></div>
+        <div class="ring-item"><span id="seconds">00</span><small>Secs</small></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Horizontal Split-Ticket Invitation Details -->
+  <section class="suite-section" id="details">
+    <h2 class="suite-heading">Reception Itinerary</h2>
+    <p class="suite-subheading">Ahar • Jhenaidah, Bangladesh</p>
+
+    <div class="ticket-stack">
+      <!-- Ticket 1: Date & Time -->
+      <article class="ticket-card">
+        <div class="ticket-stub">
+          <div class="ticket-stub-icon">🕰️</div>
+          <span class="ticket-stub-label">When</span>
+        </div>
+        <div class="ticket-body">
+          <h3>Date &amp; Reception Time</h3>
+          <p class="ticket-highlight">Monday, 28 December 2026 • 1:00 PM Onwards</p>
+          <p class="ticket-note">Reception Luncheon &amp; Blessings (Bangladesh Standard Time)</p>
+          <button class="ticket-action" onclick="downloadCalendar()">+ Add to Phone Calendar</button>
+        </div>
+      </article>
+
+      <!-- Ticket 2: Venue & Directions -->
+      <article class="ticket-card">
+        <div class="ticket-stub">
+          <div class="ticket-stub-icon">🏛️</div>
+          <span class="ticket-stub-label">Where</span>
+        </div>
+        <div class="ticket-body">
+          <h3>Ahar, Jhenaidah</h3>
+          <p class="ticket-highlight">Opposite of Old DC Court, HSS Road, Jhenaidah 7300</p>
+          <p class="ticket-note">Near Walton Plaza in Jhenaidah Sadar Paurashava (along Jessore–Jhenaidah Hwy)</p>
+          <a 
+            href="https://www.google.com/maps/search/?api=1&query=Ahar+Opposite+of+Old+DC+Court+HSS+Road+Jhenaidah+7300+Bangladesh" 
+            target="_blank" 
+            rel="noopener" 
+            class="ticket-action"
+          >
+            📍 Get Google Maps Directions
+          </a>
+        </div>
+      </article>
+
+      <!-- Ticket 3: Dress Code -->
+      <article class="ticket-card">
+        <div class="ticket-stub">
+          <div class="ticket-stub-icon">👑</div>
+          <span class="ticket-stub-label">Attire</span>
+        </div>
+        <div class="ticket-body">
+          <h3>Reception Dress Code</h3>
+          <div class="attire-grid">
+            <div class="attire-pill">🌹 <strong>Ladies:</strong> Formal Saree, Lehenga, or Reception Gown</div>
+            <div class="attire-pill">🤵 <strong>Gentlemen:</strong> Sherwani, Prince Coat, Formal Panjabi, or Suit</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Full-Screen Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="Close photo">&times;</button>
+    <img id="lightboxImg" src="" alt="Full screen portrait" />
+  </div>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <nav class="reception-bottom-bar" aria-label="Quick Actions">
+    <button class="nav-btn" onclick="launchCelebrationBurst()">✨ Sparkle</button>
+    <a 
+      href="https://www.google.com/maps/search/?api=1&query=Ahar+Opposite+of+Old+DC+Court+HSS+Road+Jhenaidah+7300+Bangladesh" 
+      target="_blank" 
+      rel="noopener" 
+      class="nav-btn gold"
+    >
+      📍 Venue Map
+    </a>
+    <button class="nav-btn" onclick="downloadCalendar()">🗓️ Save Date</button>
+  </nav>
+
+  <footer>
+    <p>✦ We look forward to celebrating this joyous afternoon with you! ✦</p>
+    <p style="margin-top: 0.35rem; opacity: 0.8;">Ahar • Opposite of Old DC Court, HSS Road, Jhenaidah 7300</p>
+  </footer>
+
+  <script>
+    /* =========================================================================
+       1. REPEATING ROYAL RECEPTION CELEBRATION (Gold Sparkles, Crimson Roses & Pearls)
+       Fires on load AND repeats every 2.8 seconds continuously!
+       ========================================================================= */
+    const canvas = document.getElementById("celebrationCanvas");
+    const ctx = canvas.getContext("2d");
+    let particles = [];
+    let animationId = null;
+    let celebrationStarted = false;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth || document.documentElement.clientWidth || 360;
+      canvas.height = window.innerHeight || document.documentElement.clientHeight || 640;
+    }
+    window.addEventListener("resize", resizeCanvas);
+    resizeCanvas();
+
+    const ROYAL_COLORS = [
+      "#d4af37", // Metallic Gold
+      "#ffd166", // Champagne Gold
+      "#a4133c", // Velvet Crimson Rose
+      "#ffccd5", // Blush Rose Petal
+      "#ffffff", // Pearl White
+      "#2d6a4f"  // Royal Emerald
+    ];
+
+    function createBurst(originX, originY, count) {
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = 3.5 + Math.random() * 10;
+        particles.push({
+          x: originX,
+          y: originY,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 3.5,
+          size: 4.5 + Math.random() * 6.5,
+          color: ROYAL_COLORS[Math.floor(Math.random() * ROYAL_COLORS.length)],
+          rotation: Math.random() * 360,
+          rotationSpeed: (Math.random() - 0.5) * 10,
+          shape: i % 3 === 0 ? "diamond" : i % 2 === 0 ? "petal" : "ribbon",
+          opacity: 1
+        });
+      }
+    }
+
+    function animateParticles() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = particles.length - 1; i >= 0; i--) {
+        const p = particles[i];
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += 0.2;
+        p.vx *= 0.985;
+        p.rotation += p.rotationSpeed;
+        p.opacity -= 0.006;
+
+        if (p.opacity <= 0 || p.y > canvas.height + 30) {
+          particles.splice(i, 1);
+          continue;
+        }
+
+        ctx.save();
+        ctx.globalAlpha = Math.max(p.opacity, 0);
+        ctx.translate(p.x, p.y);
+        ctx.rotate((p.rotation * Math.PI) / 180);
+        ctx.fillStyle = p.color;
+
+        if (p.shape === "petal") {
+          ctx.beginPath();
+          ctx.ellipse(0, 0, p.size, p.size * 0.65, 0, 0, Math.PI * 2);
+          ctx.fill();
+        } else if (p.shape === "diamond") {
+          ctx.beginPath();
+          ctx.moveTo(0, -p.size);
+          ctx.lineTo(p.size * 0.7, 0);
+          ctx.lineTo(0, p.size);
+          ctx.lineTo(-p.size * 0.7, 0);
+          ctx.closePath();
+          ctx.fill();
+        } else {
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size * 1.4, p.size * 0.7);
+        }
+        ctx.restore();
+      }
+
+      if (particles.length > 0) {
+        animationId = requestAnimationFrame(animateParticles);
+      } else {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        animationId = null;
+      }
+    }
+
+    function launchCelebrationBurst() {
+      resizeCanvas();
+      const w = canvas.width;
+      const h = canvas.height;
+
+      createBurst(w * 0.18, h * 0.5, 38);
+      createBurst(w * 0.82, h * 0.5, 38);
+      setTimeout(function () {
+        createBurst(w * 0.5, h * 0.3, 55);
+        if (!animationId) {
+          animateParticles();
+        }
+      }, 220);
+
+      if (!animationId) {
+        animateParticles();
+      }
+    }
+
+    function initRepeatingCelebration() {
+      if (celebrationStarted) return;
+      celebrationStarted = true;
+      setTimeout(launchCelebrationBurst, 200);
+      setInterval(launchCelebrationBurst, 2800);
+    }
+
+    document.addEventListener("DOMContentLoaded", initRepeatingCelebration);
+    window.addEventListener("load", initRepeatingCelebration);
+    setTimeout(initRepeatingCelebration, 400);
+
+    // 2. Full-Screen Lightbox Functions
+    function openLightbox(imgSrc) {
+      document.getElementById("lightboxImg").src = imgSrc;
+      document.getElementById("lightbox").classList.add("active");
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("active");
+    }
+
+    // 3. Live Countdown Timer (28 December 2026, 1:00 PM Bangladesh Standard Time)
+    const EVENT_DATE_ISO = "2026-12-28T13:00:00+06:00";
+    const targetTime = new Date(EVENT_DATE_ISO).getTime();
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const diff = targetTime - now;
+
+      if (diff <= 0) {
+        document.getElementById("countdown").innerHTML =
+          "<p style='color:var(--gold-bright); font-weight:700;'>🎉 The Wedding Reception Has Begun! Welcome to Ahar! 🎉</p>";
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById("days").textContent = String(days).padStart(2, "0");
+      document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    // 4. Save to Phone Calendar (.ICS) - 28 Dec 2026, 1:00 PM BST (07:00 UTC)
+    function downloadCalendar() {
+      const icsContent = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "BEGIN:VEVENT",
+        "SUMMARY:Wedding Reception at Ahar, Jhenaidah",
+        "DTSTART:20261228T070000Z",
+        "DTEND:20261228T113000Z",
+        "LOCATION:Ahar, Opposite of Old DC Court, HSS Road, Jhenaidah 7300, Bangladesh",
+        "DESCRIPTION:Grand Wedding Reception starting at 1:00 PM BST. Venue: Ahar (Opposite of Old DC Court, Near Walton Plaza, Jhenaidah Sadar Paurashava).",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\n");
+
+      const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "Wedding_Reception_28_Dec.ics";
+      link.click();
+    }
+  </script>
+</body>
+</html>
